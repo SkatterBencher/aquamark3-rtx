@@ -57,7 +57,7 @@ Alt+X opens the RTX Remix menu (upscaler, quality, debug views).
 |---|---|
 | `external/dxvk-remix` | our RTX Remix runtime: NVIDIA's dxvk-remix plus our changes as topic commits (submodule) |
 | `mod/am3_upscaled` | the material mod: 4x upscaled textures (4x-UltraSharp), PBR normal and roughness maps (PBRify), emissive masks, leaf translucency |
-| `config` | `rtx.conf` (all our settings, commented), `user.conf`, `BenchConfig.txt` |
+| `config` | `rtx.conf` (all our settings, grouped and explained; made from the dev config by `tools/release/make_release_conf.py`), `user.conf`, `BenchConfig.txt` |
 | `scripts` | `install.ps1`, the launcher, `build.ps1` |
 | `tools` | the archive reader (`pak`), the texture pipeline that made the mod (`texture-upscale`) |
 
@@ -75,8 +75,9 @@ Windows SDK, Vulkan SDK, Python 3, Meson, Ninja). Then:
 powershell -ExecutionPolicy Bypass -File scripts\build.ps1
 ```
 
-This builds `external/dxvk-remix` (release, x64) and puts `d3d9.dll` into `build\runtime\.trex`. The rest of
-the runtime (bridge, DLSS, NRC, Flow and other NVIDIA DLLs) comes from an RTX Remix runtime release.
+This builds `external/dxvk-remix`: the renderer (`.trex\d3d9.dll`) and the bridge (`.trex\NvRemixBridge.exe`,
+`d3d9_remix.dll`, `NvRemixLauncher32.exe`), staged in `build\runtime`. The NVIDIA components (DLSS, NRC, Flow, ...)
+and dxwrapper come from our release package or an RTX Remix runtime release: `scripts\build.ps1 -BaseRuntime <folder>`.
 
 ## Credits and licences
 
@@ -86,4 +87,4 @@ the runtime (bridge, DLSS, NRC, Flow and other NVIDIA DLLs) comes from an RTX Re
   **non-commercial use only** and shared under the same licence.
 - PBR maps made with [PBRify](https://github.com/Kim2091/PBRify_Remix) (CC0).
 - AquaMark3 belongs to its rights holders. **No game files are included**: you need your own copy.
-- Licence for our own code and configs: to be decided before v1.
+- Our own code, scripts and configs: MIT (see `LICENSE`).
