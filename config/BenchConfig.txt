@@ -1,0 +1,8 @@
+EnableSound=0
+
+Depth=32
+Resolution=1920x1080
+AntialiasingMode=0
+AntialiasingQuality=0
+Anisotropy=4
+Detail=4

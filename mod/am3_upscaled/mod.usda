@@ -1,0 +1,3873 @@
+#usda 1.0
+(
+    upAxis = "Z"
+)
+
+over "RootNode"
+{
+    over "Looks"
+    {
+        over "mat_0377EB89A500B4B5"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/0377EB89A500B4B5_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/0377EB89A500B4B5_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.85
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/0377EB89A500B4B5_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_038570895120AD09"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/038570895120AD09_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/038570895120AD09_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/038570895120AD09_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/038570895120AD09_m.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_04BDA45D5170E383"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/04BDA45D5170E383_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/04BDA45D5170E383_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/04BDA45D5170E383_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_04D01E21FF7C7D64"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/04D01E21FF7C7D64_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/04D01E21FF7C7D64_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/04D01E21FF7C7D64_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/04D01E21FF7C7D64_m.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_059AE2B3F7F5969E"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/059AE2B3F7F5969E_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/059AE2B3F7F5969E_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.35
+                float inputs:metallic_constant = 0.6
+                asset inputs:reflectionroughness_texture = @./textures/059AE2B3F7F5969E_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_06FD1D5E66781483"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/06FD1D5E66781483_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/06FD1D5E66781483_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/06FD1D5E66781483_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_06FE22C40E3316B8"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/06FE22C40E3316B8_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/06FE22C40E3316B8_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/06FE22C40E3316B8_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_083D029C28118210"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/083D029C28118210_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_08BC061764211522"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/08BC061764211522_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_0A6B7146D66DB40D"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/0A6B7146D66DB40D_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_0AAD7B296892F414"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/0AAD7B296892F414_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_0CF9CE7AA3A7E9C9"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/0CF9CE7AA3A7E9C9_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/0CF9CE7AA3A7E9C9_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.35
+                float inputs:metallic_constant = 0.6
+                asset inputs:reflectionroughness_texture = @./textures/0CF9CE7AA3A7E9C9_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_0D53FCC30F57A75F"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/0D53FCC30F57A75F_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/0D53FCC30F57A75F_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/0D53FCC30F57A75F_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/0D53FCC30F57A75F_m.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_0DAD33808D9A7407"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/0DAD33808D9A7407_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_0EBA6D5060F27B16"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/0EBA6D5060F27B16_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/0EBA6D5060F27B16_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/0EBA6D5060F27B16_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/0EBA6D5060F27B16_m.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_0F9CD21797D33486"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/0F9CD21797D33486_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/0F9CD21797D33486_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/0F9CD21797D33486_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/0F9CD21797D33486_m.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_1121A87172890CCF"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/1121A87172890CCF_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/1121A87172890CCF_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/1121A87172890CCF_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_113AEBC06F2D4405"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/113AEBC06F2D4405_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_14A3925D6A9E04AA"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/14A3925D6A9E04AA_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_1553606C0DFBBA24"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/1553606C0DFBBA24_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/1553606C0DFBBA24_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/1553606C0DFBBA24_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_15F6F682984C8658"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/15F6F682984C8658_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/15F6F682984C8658_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/15F6F682984C8658_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/15F6F682984C8658_m.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_1632DEC92D12135C"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/1632DEC92D12135C_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/1632DEC92D12135C_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/1632DEC92D12135C_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_16C801E035C59F36"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/16C801E035C59F36_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/16C801E035C59F36_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/16C801E035C59F36_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_1829B1D63228449C"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/1829B1D63228449C_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/1829B1D63228449C_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.9
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/1829B1D63228449C_r.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:height_texture = @./textures/1829B1D63228449C_h.dds@ (
+                    colorSpace = "raw"
+                )
+                float inputs:displace_in = 0.02
+                float inputs:displace_out = 0
+            }
+        }
+        over "mat_19DCAD7A3ACFEFA8"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/19DCAD7A3ACFEFA8_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/19DCAD7A3ACFEFA8_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.35
+                float inputs:metallic_constant = 0.6
+                asset inputs:reflectionroughness_texture = @./textures/19DCAD7A3ACFEFA8_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_19FCE173F097474A"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/19FCE173F097474A_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/19FCE173F097474A_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/19FCE173F097474A_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_1AC1D8DECFA501C1"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/1AC1D8DECFA501C1_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/1AC1D8DECFA501C1_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/1AC1D8DECFA501C1_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/1AC1D8DECFA501C1_m.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_1B1EA19232EFCE11"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/1B1EA19232EFCE11_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/1B1EA19232EFCE11_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/1B1EA19232EFCE11_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/1B1EA19232EFCE11_m.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_1C487B0EF80A33B1"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/1C487B0EF80A33B1_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_1C7CE80C4D6C8909"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/1C7CE80C4D6C8909_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_1EED00C13D457025"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/1EED00C13D457025_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_1F5D120C9806E4B7"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/1F5D120C9806E4B7_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/1F5D120C9806E4B7_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/1F5D120C9806E4B7_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/1F5D120C9806E4B7_m.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_1FB1536E9E35E835"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/1FB1536E9E35E835_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/1FB1536E9E35E835_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/1FB1536E9E35E835_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_20951A1670F8B78F"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/20951A1670F8B78F_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/20951A1670F8B78F_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/20951A1670F8B78F_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/20951A1670F8B78F_m.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_215FCD604D425CAB"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/215FCD604D425CAB_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_22FB86E831CF2712"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/22FB86E831CF2712_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/22FB86E831CF2712_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/22FB86E831CF2712_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/22FB86E831CF2712_m.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_24BA91294C41F3DA"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/24BA91294C41F3DA_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/24BA91294C41F3DA_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/24BA91294C41F3DA_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_24CD6A52396845D5"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/24CD6A52396845D5_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/24CD6A52396845D5_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/24CD6A52396845D5_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/24CD6A52396845D5_m.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_257E64108D39912D"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/257E64108D39912D_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/257E64108D39912D_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.35
+                float inputs:metallic_constant = 0.6
+                asset inputs:reflectionroughness_texture = @./textures/257E64108D39912D_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_29B29DBA6C351FBB"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/29B29DBA6C351FBB_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/29B29DBA6C351FBB_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.85
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/29B29DBA6C351FBB_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_2B7EA8FE1CF25347"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/2B7EA8FE1CF25347_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/2B7EA8FE1CF25347_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.85
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/2B7EA8FE1CF25347_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_2C0C5FF3D8EDD79C"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/2C0C5FF3D8EDD79C_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/2C0C5FF3D8EDD79C_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/2C0C5FF3D8EDD79C_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_2DF6671E93A34708"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/2DF6671E93A34708_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_2E3184B563748E9A"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/2E3184B563748E9A_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/2E3184B563748E9A_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.85
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/2E3184B563748E9A_r.dds@ (
+                    colorSpace = "raw"
+                )
+                float inputs:subsurface_measurement_distance = 1
+                asset inputs:subsurface_transmittance_texture = @./textures/2E3184B563748E9A_a.dds@ (
+                    colorSpace = "auto"
+                )
+                color3f inputs:subsurface_single_scattering_albedo = (0.8, 0.8, 0.8)
+                float inputs:subsurface_volumetric_anisotropy = 0.3
+            }
+        }
+        over "mat_332C421A42709F3F"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/332C421A42709F3F_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/332C421A42709F3F_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/332C421A42709F3F_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_34C3B9F6C0965B4E"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/34C3B9F6C0965B4E_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/34C3B9F6C0965B4E_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/34C3B9F6C0965B4E_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_35B878760F9C40F4"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/35B878760F9C40F4_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_35C2670427622EFC"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/35C2670427622EFC_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/35C2670427622EFC_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.35
+                float inputs:metallic_constant = 0.6
+                asset inputs:reflectionroughness_texture = @./textures/35C2670427622EFC_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_37110C551FC8E1C2"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/37110C551FC8E1C2_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_3731DE0D8DA09078"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/3731DE0D8DA09078_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_37D40E10DFE48A87"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/37D40E10DFE48A87_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/37D40E10DFE48A87_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/37D40E10DFE48A87_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_380D54C6FA643A45"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/380D54C6FA643A45_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/380D54C6FA643A45_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/380D54C6FA643A45_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/380D54C6FA643A45_m.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_3843F044574C4FAE"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/3843F044574C4FAE_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/3843F044574C4FAE_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/3843F044574C4FAE_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/3843F044574C4FAE_m.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_39311947BC480EBF"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/39311947BC480EBF_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/39311947BC480EBF_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/39311947BC480EBF_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/39311947BC480EBF_m.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_3AD2E1AE6337895D"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/3AD2E1AE6337895D_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_3F1932CC6A775CD8"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/3F1932CC6A775CD8_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/3F1932CC6A775CD8_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.85
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/3F1932CC6A775CD8_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_4018B3BDA43866E7"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/4018B3BDA43866E7_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_40AABA7DE8A3FF65"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/40AABA7DE8A3FF65_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/40AABA7DE8A3FF65_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/40AABA7DE8A3FF65_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_4248E624ADD45A33"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/4248E624ADD45A33_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_4309FCED75AA21BB"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/4309FCED75AA21BB_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/4309FCED75AA21BB_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/4309FCED75AA21BB_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/4309FCED75AA21BB_m.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_4384CE0CD21ABC17"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/4384CE0CD21ABC17_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/4384CE0CD21ABC17_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.5
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/4384CE0CD21ABC17_r.dds@ (
+                    colorSpace = "raw"
+                )
+                float inputs:subsurface_measurement_distance = 1
+                asset inputs:subsurface_transmittance_texture = @./textures/4384CE0CD21ABC17_a.dds@ (
+                    colorSpace = "auto"
+                )
+                color3f inputs:subsurface_single_scattering_albedo = (0.8, 0.8, 0.8)
+                float inputs:subsurface_volumetric_anisotropy = 0.3
+            }
+        }
+        over "mat_447498DEB565685F"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/447498DEB565685F_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_470859388E52CCEF"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/470859388E52CCEF_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_485D42D641393F8E"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/485D42D641393F8E_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_488A1C21D997AF16"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/488A1C21D997AF16_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/488A1C21D997AF16_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/488A1C21D997AF16_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/488A1C21D997AF16_m.dds@ (
+                    colorSpace = "raw"
+                )
+                bool inputs:enable_emission = 1
+                asset inputs:emissive_mask_texture = @./textures/488A1C21D997AF16_e.dds@ (
+                    colorSpace = "auto"
+                )
+                float inputs:emissive_intensity = 0.4
+            }
+        }
+        over "mat_48EBC658BDFB707A"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/48EBC658BDFB707A_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_490581578CC07CE2"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/490581578CC07CE2_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/490581578CC07CE2_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/490581578CC07CE2_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_4995ECDF6AFF97B2"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/4995ECDF6AFF97B2_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_49DE2CC6A8901174"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/49DE2CC6A8901174_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_4B03107A58E8F8E0"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/4B03107A58E8F8E0_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/4B03107A58E8F8E0_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/4B03107A58E8F8E0_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_4B0615217CBE63B7"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/4B0615217CBE63B7_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_4CD8EAC47AA9DDDE"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/4CD8EAC47AA9DDDE_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/4CD8EAC47AA9DDDE_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/4CD8EAC47AA9DDDE_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/4CD8EAC47AA9DDDE_m.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_4CEDFB0B3FE5EFCC"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/4CEDFB0B3FE5EFCC_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/4CEDFB0B3FE5EFCC_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/4CEDFB0B3FE5EFCC_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/4CEDFB0B3FE5EFCC_m.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_4EC4231AE2C235AB"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/4EC4231AE2C235AB_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/4EC4231AE2C235AB_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/4EC4231AE2C235AB_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_4EEBABE457EF81F7"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/4EEBABE457EF81F7_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_4F0BFD0CCE29B2E6"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/4F0BFD0CCE29B2E6_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_51B20A3859D83EEE"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/51B20A3859D83EEE_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/51B20A3859D83EEE_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/51B20A3859D83EEE_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_52413ECC00C2A899"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/52413ECC00C2A899_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/52413ECC00C2A899_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.35
+                float inputs:metallic_constant = 0.6
+                asset inputs:reflectionroughness_texture = @./textures/52413ECC00C2A899_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_527000D7D04DDC0D"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/527000D7D04DDC0D_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/527000D7D04DDC0D_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.35
+                float inputs:metallic_constant = 0.6
+                asset inputs:reflectionroughness_texture = @./textures/527000D7D04DDC0D_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_52C3FF744BD5E8E0"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/52C3FF744BD5E8E0_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_540DF8E9E15C5CDC"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/540DF8E9E15C5CDC_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_54332D98A78343EF"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/54332D98A78343EF_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_55285A8A018F0FD4"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/55285A8A018F0FD4_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/55285A8A018F0FD4_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.35
+                float inputs:metallic_constant = 0.6
+                asset inputs:reflectionroughness_texture = @./textures/55285A8A018F0FD4_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_55FDCE4648DA135B"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/55FDCE4648DA135B_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/55FDCE4648DA135B_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/55FDCE4648DA135B_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_56B87718BB27FCCA"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/56B87718BB27FCCA_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_5828B0A44C19A99A"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/5828B0A44C19A99A_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_588347718D1224FC"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/588347718D1224FC_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/588347718D1224FC_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/588347718D1224FC_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/588347718D1224FC_m.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_590EE24ABA5D890E"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/590EE24ABA5D890E_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/590EE24ABA5D890E_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.35
+                float inputs:metallic_constant = 0.6
+                asset inputs:reflectionroughness_texture = @./textures/590EE24ABA5D890E_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_59229DF73AC8E172"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/59229DF73AC8E172_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_5A8F9862593CF29A"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/5A8F9862593CF29A_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/5A8F9862593CF29A_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/5A8F9862593CF29A_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_5B375F240D95DBFE"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/5B375F240D95DBFE_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/5B375F240D95DBFE_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.9
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/5B375F240D95DBFE_r.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:height_texture = @./textures/5B375F240D95DBFE_h.dds@ (
+                    colorSpace = "raw"
+                )
+                float inputs:displace_in = 0.02
+                float inputs:displace_out = 0
+            }
+        }
+        over "mat_5C7EA94FE4123487"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/5C7EA94FE4123487_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/5C7EA94FE4123487_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/5C7EA94FE4123487_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_5D6D5D9F914B390A"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/5D6D5D9F914B390A_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_5DF5494B7F64D4FA"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/5DF5494B7F64D4FA_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/5DF5494B7F64D4FA_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/5DF5494B7F64D4FA_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/5DF5494B7F64D4FA_m.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_5E17D34BC406F461"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/5E17D34BC406F461_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/5E17D34BC406F461_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/5E17D34BC406F461_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/5E17D34BC406F461_m.dds@ (
+                    colorSpace = "raw"
+                )
+                bool inputs:enable_emission = 1
+                asset inputs:emissive_mask_texture = @./textures/5E17D34BC406F461_e.dds@ (
+                    colorSpace = "raw"
+                )
+                float inputs:emissive_intensity = 15
+            }
+        }
+        over "mat_5E32238998935758"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/5E32238998935758_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/5E32238998935758_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/5E32238998935758_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_5EE437BFE94BB5D3"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/5EE437BFE94BB5D3_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/5EE437BFE94BB5D3_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/5EE437BFE94BB5D3_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_6006B2900A59362A"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/6006B2900A59362A_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/6006B2900A59362A_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/6006B2900A59362A_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_60E39FA4B86E709C"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/60E39FA4B86E709C_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_6219FB178267E65F"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/6219FB178267E65F_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_623993EE79D51601"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/623993EE79D51601_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/623993EE79D51601_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.85
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/623993EE79D51601_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_63456A4FE0E30BE8"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/63456A4FE0E30BE8_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/63456A4FE0E30BE8_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/63456A4FE0E30BE8_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_63CA24E476E07B75"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/63CA24E476E07B75_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_6473519ACA354457"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/6473519ACA354457_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_6495CB365155D47F"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/6495CB365155D47F_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_64B75A6CF221E038"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/64B75A6CF221E038_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/64B75A6CF221E038_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/64B75A6CF221E038_r.dds@ (
+                    colorSpace = "raw"
+                )
+                bool inputs:enable_emission = 1
+                asset inputs:emissive_mask_texture = @./textures/64B75A6CF221E038_e.dds@ (
+                    colorSpace = "raw"
+                )
+                float inputs:emissive_intensity = 15
+            }
+        }
+        over "mat_64D25C7B8FF172AA"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/64D25C7B8FF172AA_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/64D25C7B8FF172AA_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/64D25C7B8FF172AA_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_674B336CB3F8EEF9"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/674B336CB3F8EEF9_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/674B336CB3F8EEF9_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.85
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/674B336CB3F8EEF9_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_67FB32296DE05B63"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/67FB32296DE05B63_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/67FB32296DE05B63_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/67FB32296DE05B63_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_68644140B502C01B"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/68644140B502C01B_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_6A00349101B18EAA"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/6A00349101B18EAA_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/6A00349101B18EAA_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/6A00349101B18EAA_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_6B2515217B2E0FBE"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/6B2515217B2E0FBE_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_6C7393B0373568C9"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/6C7393B0373568C9_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/6C7393B0373568C9_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.35
+                float inputs:metallic_constant = 0.6
+                asset inputs:reflectionroughness_texture = @./textures/6C7393B0373568C9_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_6D303905197A9389"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/4B0615217CBE63B7_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/4B0615217CBE63B7_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.9
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/4B0615217CBE63B7_r.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:height_texture = @./textures/4B0615217CBE63B7_h.dds@ (
+                    colorSpace = "raw"
+                )
+                float inputs:displace_in = 0.02
+                float inputs:displace_out = 0
+                asset inputs:metallic_texture = @./textures/terrain_map.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_6DF878446F769100"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/6DF878446F769100_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_6FFB4A6011751F08"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/6FFB4A6011751F08_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_703FEE8968AB1639"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/703FEE8968AB1639_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/703FEE8968AB1639_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/703FEE8968AB1639_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/703FEE8968AB1639_m.dds@ (
+                    colorSpace = "raw"
+                )
+                bool inputs:enable_emission = 1
+                asset inputs:emissive_mask_texture = @./textures/703FEE8968AB1639_e.dds@ (
+                    colorSpace = "raw"
+                )
+                float inputs:emissive_intensity = 25
+            }
+        }
+        over "mat_70AFB39F50DB4266"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/70AFB39F50DB4266_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_73294C91E0725263"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/73294C91E0725263_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_74E87BED42FF8FCF"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/74E87BED42FF8FCF_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_75F307B964CA6A67"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/75F307B964CA6A67_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_77E67EEF0B5AFEB6"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/77E67EEF0B5AFEB6_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/77E67EEF0B5AFEB6_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/77E67EEF0B5AFEB6_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_786D9D1D51128D16"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/786D9D1D51128D16_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/786D9D1D51128D16_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.35
+                float inputs:metallic_constant = 0.6
+                asset inputs:reflectionroughness_texture = @./textures/786D9D1D51128D16_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_797D86A157230269"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/797D86A157230269_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/797D86A157230269_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/797D86A157230269_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_798E6EB5269C879B"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/798E6EB5269C879B_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/798E6EB5269C879B_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.35
+                float inputs:metallic_constant = 0.6
+                asset inputs:reflectionroughness_texture = @./textures/798E6EB5269C879B_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_7A4ABDB8E3345360"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/7A4ABDB8E3345360_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/7A4ABDB8E3345360_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/7A4ABDB8E3345360_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_7ACE0DD08C570CA2"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/7ACE0DD08C570CA2_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/7ACE0DD08C570CA2_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/7ACE0DD08C570CA2_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_7BF602313F834DCA"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/7BF602313F834DCA_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_7D0EC433A898C811"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/7D0EC433A898C811_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/7D0EC433A898C811_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/7D0EC433A898C811_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_7F3EAC06721E1300"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/7F3EAC06721E1300_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_7F9AD6A32FB24C20"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/7F9AD6A32FB24C20_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_801A1C4674CD9B62"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/801A1C4674CD9B62_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_81BFC1CD20239E91"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/81BFC1CD20239E91_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_82EE1D6701E7A281"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/82EE1D6701E7A281_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/82EE1D6701E7A281_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/82EE1D6701E7A281_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_8396317C1F8D7295"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/8396317C1F8D7295_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/8396317C1F8D7295_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/8396317C1F8D7295_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_8448DD8A34F862CA"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/8448DD8A34F862CA_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_844948F8C20B2C5D"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/844948F8C20B2C5D_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/844948F8C20B2C5D_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/844948F8C20B2C5D_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/844948F8C20B2C5D_m.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_84ADAA264EA604A8"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/84ADAA264EA604A8_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/84ADAA264EA604A8_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/84ADAA264EA604A8_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_85A755FBC8B9BED6"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/85A755FBC8B9BED6_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/85A755FBC8B9BED6_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.85
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/85A755FBC8B9BED6_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_85E01E353D4C35D9"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/85E01E353D4C35D9_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/85E01E353D4C35D9_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/85E01E353D4C35D9_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_872FB71560E8FA8E"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/872FB71560E8FA8E_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/872FB71560E8FA8E_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/872FB71560E8FA8E_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_87A97E5872BDF717"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/87A97E5872BDF717_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/87A97E5872BDF717_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/87A97E5872BDF717_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_87DE4B651B6C06D1"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/87DE4B651B6C06D1_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/87DE4B651B6C06D1_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.35
+                float inputs:metallic_constant = 0.6
+                asset inputs:reflectionroughness_texture = @./textures/87DE4B651B6C06D1_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_8856C3DE745A79E5"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/8856C3DE745A79E5_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/8856C3DE745A79E5_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/8856C3DE745A79E5_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_8A55D4CBF0E73C8E"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/8A55D4CBF0E73C8E_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/8A55D4CBF0E73C8E_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.35
+                float inputs:metallic_constant = 0.6
+                asset inputs:reflectionroughness_texture = @./textures/8A55D4CBF0E73C8E_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_8B686E308FF12D4F"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/8B686E308FF12D4F_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/8B686E308FF12D4F_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.9
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/8B686E308FF12D4F_r.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:height_texture = @./textures/8B686E308FF12D4F_h.dds@ (
+                    colorSpace = "raw"
+                )
+                float inputs:displace_in = 0.02
+                float inputs:displace_out = 0
+            }
+        }
+        over "mat_8D4966F1F4DD5B25"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/8D4966F1F4DD5B25_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/8D4966F1F4DD5B25_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/8D4966F1F4DD5B25_r.dds@ (
+                    colorSpace = "raw"
+                )
+                bool inputs:enable_emission = 1
+                asset inputs:emissive_mask_texture = @./textures/8D4966F1F4DD5B25_e.dds@ (
+                    colorSpace = "auto"
+                )
+                float inputs:emissive_intensity = 0.4
+            }
+        }
+        over "mat_8D93D1CB7DF10CE1"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/8D93D1CB7DF10CE1_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/8D93D1CB7DF10CE1_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/8D93D1CB7DF10CE1_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_900E6D8B6FB9291E"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/900E6D8B6FB9291E_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/900E6D8B6FB9291E_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.35
+                float inputs:metallic_constant = 0.6
+                asset inputs:reflectionroughness_texture = @./textures/900E6D8B6FB9291E_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_904F4F000B8CAF0C"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/904F4F000B8CAF0C_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_90B4B873EF966FBE"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/90B4B873EF966FBE_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/90B4B873EF966FBE_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/90B4B873EF966FBE_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_92C5D84B058D8ED9"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/92C5D84B058D8ED9_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/92C5D84B058D8ED9_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.35
+                float inputs:metallic_constant = 0.6
+                asset inputs:reflectionroughness_texture = @./textures/92C5D84B058D8ED9_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_9392AF1AFB977B76"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/9392AF1AFB977B76_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/9392AF1AFB977B76_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/9392AF1AFB977B76_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/9392AF1AFB977B76_m.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_93D3CF389B0B668C"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/93D3CF389B0B668C_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/93D3CF389B0B668C_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.85
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/93D3CF389B0B668C_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_954F17AD168EF7E7"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/954F17AD168EF7E7_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/954F17AD168EF7E7_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.85
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/954F17AD168EF7E7_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_95C854A5620517CD"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/95C854A5620517CD_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_95FA118C697B1418"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/95FA118C697B1418_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_9606FA23470D637A"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/9606FA23470D637A_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_96112618B3AA1C65"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/96112618B3AA1C65_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/96112618B3AA1C65_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/96112618B3AA1C65_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/96112618B3AA1C65_m.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_982ACF1799AEA43B"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/982ACF1799AEA43B_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_984BDB844F18F9F2"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/984BDB844F18F9F2_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/984BDB844F18F9F2_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/984BDB844F18F9F2_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_987619771F1A0D26"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/987619771F1A0D26_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/987619771F1A0D26_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/987619771F1A0D26_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_990431BC5B3CEBF0"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/990431BC5B3CEBF0_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_9B61BDA3FAE5F4D4"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/9B61BDA3FAE5F4D4_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_9BD0B8FDBD645E61"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/9BD0B8FDBD645E61_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/9BD0B8FDBD645E61_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/9BD0B8FDBD645E61_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/9BD0B8FDBD645E61_m.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_9C2B0943C2647FEA"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/9C2B0943C2647FEA_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_9CF1E2147F0A6DED"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/9CF1E2147F0A6DED_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/9CF1E2147F0A6DED_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/9CF1E2147F0A6DED_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_9DE79C962223BB6E"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/9DE79C962223BB6E_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/9DE79C962223BB6E_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/9DE79C962223BB6E_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_9DF634D9A2C28A3D"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/9DF634D9A2C28A3D_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_9E4AC4CCC9DCCCC8"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/9E4AC4CCC9DCCCC8_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/9E4AC4CCC9DCCCC8_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.35
+                float inputs:metallic_constant = 0.6
+                asset inputs:reflectionroughness_texture = @./textures/9E4AC4CCC9DCCCC8_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_9E7E0B64B519C293"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/9E7E0B64B519C293_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_9E9A9496EB479F46"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/9E9A9496EB479F46_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/9E9A9496EB479F46_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/9E9A9496EB479F46_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/9E9A9496EB479F46_m.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_A0BEA49B45FB8C02"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/A0BEA49B45FB8C02_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/A0BEA49B45FB8C02_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/A0BEA49B45FB8C02_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_A476B0A65114CE35"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/A476B0A65114CE35_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/A476B0A65114CE35_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.5
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/A476B0A65114CE35_r.dds@ (
+                    colorSpace = "raw"
+                )
+                float inputs:subsurface_measurement_distance = 1
+                asset inputs:subsurface_transmittance_texture = @./textures/A476B0A65114CE35_a.dds@ (
+                    colorSpace = "auto"
+                )
+                color3f inputs:subsurface_single_scattering_albedo = (0.8, 0.8, 0.8)
+                float inputs:subsurface_volumetric_anisotropy = 0.3
+            }
+        }
+        over "mat_A8C04AD31C6104F9"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/A8C04AD31C6104F9_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/A8C04AD31C6104F9_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/A8C04AD31C6104F9_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_AA4C9F3E17FEFF55"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/AA4C9F3E17FEFF55_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_AC1049CD2C234F73"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/AC1049CD2C234F73_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/AC1049CD2C234F73_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/AC1049CD2C234F73_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_AEDC89AF5C6CED95"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/AEDC89AF5C6CED95_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_AEE1989D8AFFA634"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/AEE1989D8AFFA634_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_AF80E356D51F87A3"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/AF80E356D51F87A3_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_AF89FDF4DE5B277C"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/AF89FDF4DE5B277C_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_B238DF26A016E9BB"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/B238DF26A016E9BB_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_B6D176B8BDFEFC4E"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/B6D176B8BDFEFC4E_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/B6D176B8BDFEFC4E_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.9
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/B6D176B8BDFEFC4E_r.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:height_texture = @./textures/B6D176B8BDFEFC4E_h.dds@ (
+                    colorSpace = "raw"
+                )
+                float inputs:displace_in = 0.02
+                float inputs:displace_out = 0
+            }
+        }
+        over "mat_B6E9935818251ED1"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/B6E9935818251ED1_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/B6E9935818251ED1_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/B6E9935818251ED1_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_B843F4852D35922B"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/B843F4852D35922B_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_B8D825860FFE3274"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/B8D825860FFE3274_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_BA5D96BFFD5BA583"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/BA5D96BFFD5BA583_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/BA5D96BFFD5BA583_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.35
+                float inputs:metallic_constant = 0.6
+                asset inputs:reflectionroughness_texture = @./textures/BA5D96BFFD5BA583_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_BA79AE8408263F83"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/BA79AE8408263F83_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/BA79AE8408263F83_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.85
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/BA79AE8408263F83_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_BAF8AA90F7CB8673"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/BAF8AA90F7CB8673_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_BD8AE6B39B714408"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/BD8AE6B39B714408_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/BD8AE6B39B714408_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/BD8AE6B39B714408_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_BDA468D5EE8DD5F7"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/BDA468D5EE8DD5F7_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_BE6D71B0E6411B7C"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/BE6D71B0E6411B7C_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/BE6D71B0E6411B7C_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/BE6D71B0E6411B7C_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_C053A16B3421FD80"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/C053A16B3421FD80_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_C0862B37D8E4E83A"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/C0862B37D8E4E83A_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_C23579AE42FF2005"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/C23579AE42FF2005_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_C3709C9B60A73C63"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/C3709C9B60A73C63_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_C54040D6ED760AA4"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/C54040D6ED760AA4_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/C54040D6ED760AA4_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.85
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/C54040D6ED760AA4_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_C5CEC0275341F6F5"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/C5CEC0275341F6F5_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_C86329AA8FEE5B49"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/C86329AA8FEE5B49_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_C8CF67965100E3E7"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/C8CF67965100E3E7_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/C8CF67965100E3E7_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/C8CF67965100E3E7_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/C8CF67965100E3E7_m.dds@ (
+                    colorSpace = "raw"
+                )
+                bool inputs:enable_emission = 1
+                asset inputs:emissive_mask_texture = @./textures/C8CF67965100E3E7_e.dds@ (
+                    colorSpace = "raw"
+                )
+                float inputs:emissive_intensity = 15
+            }
+        }
+        over "mat_C9B54AF161550C56"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/C9B54AF161550C56_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/C9B54AF161550C56_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.85
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/C9B54AF161550C56_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_CBCC8A1A05CDC498"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/CBCC8A1A05CDC498_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/CBCC8A1A05CDC498_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/CBCC8A1A05CDC498_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/CBCC8A1A05CDC498_m.dds@ (
+                    colorSpace = "raw"
+                )
+                bool inputs:enable_emission = 1
+                asset inputs:emissive_mask_texture = @./textures/CBCC8A1A05CDC498_e.dds@ (
+                    colorSpace = "raw"
+                )
+                float inputs:emissive_intensity = 15
+            }
+        }
+        over "mat_D0F1EB7A49616BB2"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/D0F1EB7A49616BB2_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_D2A2D82B26E6F352"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/D2A2D82B26E6F352_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/D2A2D82B26E6F352_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/D2A2D82B26E6F352_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_D2E2D8D2441BE1FB"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/D2E2D8D2441BE1FB_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/D2E2D8D2441BE1FB_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/D2E2D8D2441BE1FB_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/D2E2D8D2441BE1FB_m.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_D38B40EE47010177"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/D38B40EE47010177_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_D42E51389B726848"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/D42E51389B726848_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/D42E51389B726848_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/D42E51389B726848_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/D42E51389B726848_m.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_D45BBAD6F2BB6FD0"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/D45BBAD6F2BB6FD0_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_D4BA9428A916EB11"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/D4BA9428A916EB11_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_D4C416EEE4C1E35C"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/D4C416EEE4C1E35C_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/D4C416EEE4C1E35C_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.35
+                float inputs:metallic_constant = 0.6
+                asset inputs:reflectionroughness_texture = @./textures/D4C416EEE4C1E35C_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_D5DFEE02BD526CAF"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/D5DFEE02BD526CAF_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/D5DFEE02BD526CAF_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/D5DFEE02BD526CAF_r.dds@ (
+                    colorSpace = "raw"
+                )
+                bool inputs:enable_emission = 1
+                asset inputs:emissive_mask_texture = @./textures/D5DFEE02BD526CAF_e.dds@ (
+                    colorSpace = "raw"
+                )
+                float inputs:emissive_intensity = 15
+            }
+        }
+        over "mat_D73AB61B9CE30C2A"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/D73AB61B9CE30C2A_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_D7C6DB6D25128909"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/D7C6DB6D25128909_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_D7CD373C5F4C2A34"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/D7CD373C5F4C2A34_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_D85E88A5DF6E4C42"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/D85E88A5DF6E4C42_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/D85E88A5DF6E4C42_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/D85E88A5DF6E4C42_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_D93B0C226CF9B794"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/D93B0C226CF9B794_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/D93B0C226CF9B794_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/D93B0C226CF9B794_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/D93B0C226CF9B794_m.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_D9BBCAB889669BAE"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/D9BBCAB889669BAE_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/D9BBCAB889669BAE_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/D9BBCAB889669BAE_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_DB271AE115C72AB0"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/DB271AE115C72AB0_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/DB271AE115C72AB0_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.35
+                float inputs:metallic_constant = 0.6
+                asset inputs:reflectionroughness_texture = @./textures/DB271AE115C72AB0_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_DCA3956D9F42438D"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/DCA3956D9F42438D_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_DEF7B61F8312A07D"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/DEF7B61F8312A07D_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/DEF7B61F8312A07D_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/DEF7B61F8312A07D_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/DEF7B61F8312A07D_m.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_DEFDCA5EE0638F62"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/DEFDCA5EE0638F62_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/DEFDCA5EE0638F62_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/DEFDCA5EE0638F62_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_DFF7DAB9B707D996"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/DFF7DAB9B707D996_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/DFF7DAB9B707D996_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/DFF7DAB9B707D996_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_E04DA258637B143B"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/E04DA258637B143B_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_E1B6AA1D699A6CA1"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/E1B6AA1D699A6CA1_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_E3181FEDA8945662"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/E3181FEDA8945662_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_E339F03501373ADA"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/E339F03501373ADA_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_E3431F39E8151517"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/E3431F39E8151517_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_E5FB0D6D89DF44CD"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/E5FB0D6D89DF44CD_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/E5FB0D6D89DF44CD_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/E5FB0D6D89DF44CD_r.dds@ (
+                    colorSpace = "raw"
+                )
+                bool inputs:enable_emission = 1
+                asset inputs:emissive_mask_texture = @./textures/E5FB0D6D89DF44CD_e.dds@ (
+                    colorSpace = "auto"
+                )
+                float inputs:emissive_intensity = 8
+            }
+        }
+        over "mat_E938A9D1EE2194B9"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/E938A9D1EE2194B9_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/E938A9D1EE2194B9_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/E938A9D1EE2194B9_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_E93F6FE703A278B8"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/E93F6FE703A278B8_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_E9C718D5A5A2A615"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/E9C718D5A5A2A615_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/E9C718D5A5A2A615_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/E9C718D5A5A2A615_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/E9C718D5A5A2A615_m.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_EA119907A0C1E3BB"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/EA119907A0C1E3BB_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/EA119907A0C1E3BB_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.85
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/EA119907A0C1E3BB_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_ECCE188E5A9AD7C3"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/ECCE188E5A9AD7C3_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/ECCE188E5A9AD7C3_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/ECCE188E5A9AD7C3_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_ED237D8F21B6A887"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/ED237D8F21B6A887_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/ED237D8F21B6A887_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/ED237D8F21B6A887_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_EDF06AD51619F72D"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/EDF06AD51619F72D_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/EDF06AD51619F72D_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/EDF06AD51619F72D_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_EE93970F6F1BC616"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/EE93970F6F1BC616_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_F0E3AF61D7A901EA"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/F0E3AF61D7A901EA_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_F1118B3F70F1C3BC"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/F1118B3F70F1C3BC_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/F1118B3F70F1C3BC_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.85
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/F1118B3F70F1C3BC_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_F19DAD666DEE608D"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/F19DAD666DEE608D_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/F19DAD666DEE608D_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/F19DAD666DEE608D_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/F19DAD666DEE608D_m.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_F1AE84D757A6C5E4"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/F1AE84D757A6C5E4_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/F1AE84D757A6C5E4_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/F1AE84D757A6C5E4_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_F24C67E2F966A3DB"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/F24C67E2F966A3DB_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_F25565F9F014A568"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/F25565F9F014A568_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/F25565F9F014A568_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/F25565F9F014A568_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/F25565F9F014A568_m.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_F2676264740CF4B8"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/F2676264740CF4B8_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/F2676264740CF4B8_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.85
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/F2676264740CF4B8_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_F503DF00B3D0248A"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/F503DF00B3D0248A_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/F503DF00B3D0248A_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/F503DF00B3D0248A_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_F54E35081C5F95FF"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/F54E35081C5F95FF_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_F7C4704C2AA95BD5"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/F7C4704C2AA95BD5_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_F8A3A4905F25574E"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/F8A3A4905F25574E_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_F98C19142A7F3327"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/F98C19142A7F3327_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/F98C19142A7F3327_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/F98C19142A7F3327_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/F98C19142A7F3327_m.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_FACA4681F03CC21E"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/FACA4681F03CC21E_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/FACA4681F03CC21E_pnm.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.4
+                float inputs:metallic_constant = 0
+                asset inputs:reflectionroughness_texture = @./textures/FACA4681F03CC21E_rm.dds@ (
+                    colorSpace = "raw"
+                )
+                asset inputs:metallic_texture = @./textures/FACA4681F03CC21E_m.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_FC787C006DABE7D0"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/FC787C006DABE7D0_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/FC787C006DABE7D0_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.6
+                float inputs:metallic_constant = 0.1
+                asset inputs:reflectionroughness_texture = @./textures/FC787C006DABE7D0_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_FCDDB794F21FEADF"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/FCDDB794F21FEADF_a.dds@ (
+                    colorSpace = "auto"
+                )
+            }
+        }
+        over "mat_FCE1B1903257888D"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/FCE1B1903257888D_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/FCE1B1903257888D_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.35
+                float inputs:metallic_constant = 0.6
+                asset inputs:reflectionroughness_texture = @./textures/FCE1B1903257888D_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+        over "mat_FED4D7AF21CF1405"
+        {
+            over "Shader"
+            {
+                asset inputs:diffuse_texture = @./textures/FED4D7AF21CF1405_a.dds@ (
+                    colorSpace = "auto"
+                )
+                asset inputs:normalmap_texture = @./textures/FED4D7AF21CF1405_pn.dds@ (
+                    colorSpace = "raw"
+                )
+                int inputs:encoding = 2
+                float inputs:reflection_roughness_constant = 0.35
+                float inputs:metallic_constant = 0.6
+                asset inputs:reflectionroughness_texture = @./textures/FED4D7AF21CF1405_r.dds@ (
+                    colorSpace = "raw"
+                )
+            }
+        }
+    }
+}

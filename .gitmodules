@@ -1,0 +1,4 @@
+[submodule "external/dxvk-remix"]
+	path = external/dxvk-remix
+	url = git@github.com:SkatterBencher/dxvk-remix-am3.git
+	branch = main

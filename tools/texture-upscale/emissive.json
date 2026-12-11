@@ -1,0 +1,36 @@
+{
+ "5E17D34BC406F461": {
+  "intensity": 15
+ },
+ "C8CF67965100E3E7": {
+  "intensity": 15
+ },
+ "64B75A6CF221E038": {
+  "intensity": 15
+ },
+ "CBCC8A1A05CDC498": {
+  "intensity": 15
+ },
+ "E5FB0D6D89DF44CD": {
+  "intensity": 8,
+  "color": true
+ },
+ "703FEE8968AB1639": {
+  "intensity": 25,
+  "threshold": 0.65
+ },
+ "488A1C21D997AF16": {
+  "intensity": 0.4,
+  "threshold": 0.35,
+  "color": true
+ },
+ "8D4966F1F4DD5B25": {
+  "intensity": 0.4,
+  "threshold": 0.35,
+  "color": true
+ },
+ "D5DFEE02BD526CAF": {
+  "intensity": 15,
+  "threshold": 0.45
+ }
+}
