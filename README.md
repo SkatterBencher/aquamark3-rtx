@@ -42,9 +42,12 @@ Double-click `Start-AquaMark3-RTX.cmd` in the install folder (keeps the window o
 spreads the game and the Remix bridge over all CPU cores - started directly, both end up pinned to one
 core and the game stalls). Then start the benchmark from the menu.
 
+- **First start:** RTX Remix shows its first-use guide (including whether it may send crash and usage reports).
+  Click through it once; until then it holds the mouse and keyboard, so the AquaMark3 menu behind it doesn't react.
 - **Unregistered AquaMark3:** the menu only offers 1024x768.
 - **Registered (commercial) AquaMark3:** `Start-AquaMark3-RTX.cmd -Bench` runs the automated benchmark with
   `BenchConfig.txt` (1920x1080 by default), and the menu offers all resolutions.
+  The registration lives in `Documents\AquaMark3\License.txt`; without it the game ignores `-Bench` and opens the menu.
 
 Alt+X opens the RTX Remix menu (upscaler, quality, debug views).
 
