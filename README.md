@@ -59,7 +59,8 @@ Alt+X opens the RTX Remix menu (upscaler, quality, debug views).
 | `mod/am3_upscaled` | the material mod: 4x upscaled textures (4x-UltraSharp), PBR normal and roughness maps (PBRify), emissive masks, leaf translucency |
 | `config` | `rtx.conf` (all our settings, grouped and explained; made from the dev config by `tools/release/make_release_conf.py`), `user.conf`, `BenchConfig.txt` |
 | `scripts` | `install.ps1`, the launcher, `build.ps1` |
-| `tools` | the archive reader (`pak`), the texture pipeline that made the mod (`texture-upscale`) |
+| `tools` | the archive reader (`pak`), the texture pipeline that made the mod (`texture-upscale`), capturing and frame-by-frame comparison of runs (`capture`, `compare`, see `tools/README.md`) |
+| `AGENTS.md` | a guide for AI assistants: start your own RTX Remix project from what we learned |
 
 The changes to the runtime, one commit each in `external/dxvk-remix`: camera from the vertex shader
 constants, shader-path texture and vertex handling, static terrain, materials and particles, game / effect /
