@@ -57,7 +57,7 @@ Each step rests on the one before; tuning a later step early gets thrown away.
   what was actually applied.
 - **Config syntax.** Vector options are `a, b, c` without brackets; `(1, 1, 1)` silently parses as zero.
 - **CPU affinity.** The game and `NvRemixBridge.exe` can both start pinned to one core and starve each other.
-  `scripts/AquaMark3-RTX.ps1` widens the affinity as soon as each process appears.
+  The launcher (`launcher/AquaMark3RTX.cs`) widens the affinity as soon as each process appears.
 - **Early DLL unload.** Some games load `d3d9.dll`, unload it and load it again; Remix is gone by then. A wrapper
   (dxwrapper) in front of Remix survives it.
 - **Debug vs release builds** of the bridge behave differently and log differently; `build_bridge_all.bat` leaves only the

@@ -2,7 +2,7 @@
 explanation; run notes, commented-out lines and development-only settings dropped.
 
 make_release_conf.py DEV_RTX_CONF OUT_RTX_CONF
-The height file path becomes @HEIGHT_FILE@ (filled in by scripts/install.ps1)."""
+The height file path becomes @HEIGHT_FILE@ (filled in by the setup, installer/setup-steps.ps1)."""
 import re
 import sys
 

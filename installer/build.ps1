@@ -38,11 +38,21 @@ New-Item -ItemType Directory -Force $payload, $out | Out-Null
 
 Step 'payload: runtime'
 $rt = Join-Path $payload 'runtime'
-if (Test-Path $rt) { Remove-Item $rt -Recurse -Force }
+foreach ($d in $rt, (Join-Path $payload 'docs')) { if (Test-Path $d) { Remove-Item $d -Recurse -Force } }
 Expand-Archive -Path $RuntimeZip -DestinationPath $rt
 # Players don't need debug symbols, and analysis notes from debugging don't belong in a release.
 Get-ChildItem $rt -Recurse -File -Include *.pdb, 'analyze_*.txt' | Remove-Item -Force
 if (-not (Test-Path (Join-Path $rt '.trex\d3d9.dll'))) { throw 'runtime incomplete: .trex\d3d9.dll missing' }
+# NVIDIA's licence files from the RTX Remix runtime release go to the docs folder: in the install folder, the runtime's
+# License.txt would replace AquaMark3's own license.txt.
+New-Item -ItemType Directory -Force (Join-Path $payload 'docs') | Out-Null
+$nv = @{ 'License.txt' = 'RTX-Remix-License.txt'; 'ThirdPartyLicenses-dxvk.txt' = 'ThirdPartyLicenses-dxvk.txt';
+         'ThirdPartyLicenses-bridge.txt' = 'ThirdPartyLicenses-bridge.txt'; 'ThirdPartyLicenses-dxwrapper.txt' = 'ThirdPartyLicenses-dxwrapper.txt' }
+foreach ($k in $nv.Keys) {
+  $f = Join-Path $rt $k
+  if (-not (Test-Path $f)) { throw "runtime incomplete: $k missing (take it from the RTX Remix runtime release)" }
+  Move-Item $f (Join-Path $payload "docs\$($nv[$k])") -Force
+}
 
 Step 'payload: mod, configs, fixed aquamark.exe, launcher, setup steps, docs'
 robocopy (Join-Path $repo 'mod\am3_upscaled') (Join-Path $payload 'mod\am3_upscaled') /MIR /NFL /NDL /NJH /NJS /NP | Out-Null
