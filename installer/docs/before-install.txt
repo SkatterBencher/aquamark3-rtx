@@ -1,0 +1,38 @@
+AquaMark3 RTX
+=============
+
+AquaMark3 (2003) path-traced with NVIDIA RTX Remix: ray-traced light and shadows, upscaled textures, simulated
+smoke and an underwater atmosphere. Free and open source: https://github.com/SkatterBencher/aquamark3-rtx
+
+What you need
+-------------
+- Your own AquaMark3 (the 2003 benchmark by Massive Development), installed on this PC.
+- Windows 10 or 11, 64-bit.
+- An NVIDIA GeForce RTX graphics card with a current driver. Developed and tested on an RTX 4090, where the
+  benchmark runs path-traced at 1080p at about 25 to 35 frames per second.
+- About 5 GB of free disk space.
+
+What setup does
+---------------
+1. Copies your AquaMark3 folder into a new folder (default: AquaMark3-RTX in your user folder).
+   Your AquaMark3 folder is not changed.
+2. In the copy: replaces aquamark.exe and direcpll.dll with the community Vista/x64 fix (2008) if yours are the
+   original 2003 files; the original aquamark.exe doesn't start on current Windows. Changes one terrain setting in pak\data1.pak (a finer distant
+   ground; benchmark scores are then not comparable with the original) and builds a terrain height file from it.
+3. Adds the RTX Remix runtime, the AquaMark3 RTX material mod, the settings and the AquaMark3 RTX launcher.
+
+Licence
+-------
+AquaMark3 itself is unchanged in what it allows: unregistered, it runs from its menu at 1024x768. The automated
+benchmark run at other resolutions needs your own AquaMark3 licence (Professional Plus or higher). You can add it
+during setup, or later in the launcher.
+
+Starting
+--------
+Start AquaMark3 RTX from its shortcut: the launcher checks your NVIDIA driver, handles the licence and lets you choose
+between the AquaMark3 menu and a benchmark run. Alt+X opens the RTX Remix menu in the game.
+
+Crash and usage reports
+-----------------------
+RTX Remix can send crash and usage reports to NVIDIA. In AquaMark3 RTX this is off, and RTX Remix's first-start guide
+(where it asks) is skipped. To turn reporting on: Alt+X in the game, then the permissions tab.

@@ -1,0 +1,11 @@
+AquaMark3 RTX - licences and credits
+
+AquaMark3 RTX code (launcher, setup, tools, configuration): MIT licence, Copyright (c) 2026 SkatterBencher.
+RTX Remix runtime: NVIDIA dxvk-remix (MIT, https://github.com/NVIDIAGameWorks/dxvk-remix/blob/main/LICENSE-MIT),
+  with our changes: https://github.com/SkatterBencher/dxvk-remix-am3
+NVIDIA components shipped with the RTX Remix runtime (DLSS, NRC, NVIDIA Flow, ...): NVIDIA's licences.
+Upscaled textures: made with the 4x-UltraSharp model by Kim2091, CC BY-NC-SA 4.0 (non-commercial); the textures
+  in rtx-remix\mods\am3_upscaled carry the same licence. PBR maps made with PBRify (CC0).
+AquaMark3: (c) 2003 Massive Development; belongs to its rights holders. Not included: setup copies your own install.
+aquamark.exe Vista/x64 fix (2008): a community fix for running AquaMark3 on 64-bit Windows Vista and later.
+This project is not affiliated with Massive Development or NVIDIA.

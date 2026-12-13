@@ -9,6 +9,15 @@ import sys
 DROP = [r"^rtx\.capture", r"^rtx\.spriteLogInterval$", r"^rtx\.drawLogFrames$", r"^rtx\.flow\.testEmitter", r"^rtx\.flow\.logInterval$",
         r"^rtx\.am3DebugLog$", r"^dxvk\.enableAftermath", r"^rtx\.hideTest", r"^rtx\.terrainDumpPath$"]
 
+# Release-only settings, appended at the end (not in the dev rtx.conf).
+RELEASE = """# ====================================================================================================
+# Release
+# RTX Remix's first-start guide is skipped. Its crash and usage reporting to NVIDIA then stays off (no consent is stored);
+# players can turn it on in the Remix menu (Alt+X), permissions tab. This setting also hides Remix's own error pop-ups,
+# so the AquaMark3 RTX launcher checks the NVIDIA driver version itself.
+# ====================================================================================================
+rtx.automation.disableBlockingDialogBoxes = True"""
+
 SECTIONS = [  # (title, explanation, key patterns) - first match wins
     ("Camera and geometry",
      "AquaMark3 transforms everything in its vertex shaders, so Remix gets no usable camera or world matrices. The camera is\n"
@@ -80,6 +89,7 @@ def main(src, dst):
         out.append("# " + "=" * 100)
         out += ["%s = %s" % kv for kv in items]
         out.append("")
+    out += RELEASE.splitlines() + [""]
     open(dst, "w", encoding="utf-8", newline="\r\n").write("\n".join(out))
     print("%d settings, %d dropped lines" % (len(settings), 0), "other:", [k for k, _ in other])
 
